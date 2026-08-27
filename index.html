@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geneva Lüks Qol Saatları | Xüsusi Endirim</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Poppins', sans-serif, system-ui; }
+        body { background: #0a0a0c; color: #fff; padding-bottom: 50px; }
+        
+        /* Banner Header */
+        header {
+            background: linear-gradient(135deg, #111, #1a1a2e);
+            text-align: center;
+            padding: 40px 20px;
+            border-bottom: 2px solid #ffd700;
+        }
+        header h1 { font-size: 28px; color: #ffd700; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 8px; }
+        header p { color: #ccc; font-size: 15px; }
+
+        /* Məhsullar Şəbəkəsi */
+        .container { max-width: 1100px; margin: 30px auto; padding: 0 15px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+
+        /* Məhsul Kartı */
+        .card {
+            background: #14141c;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid #222230;
+            transition: transform 0.3s, box-shadow 0.3s;
+            position: relative;
+        }
+        .card:hover { transform: translateY(-8px); box-shadow: 0 10px 25px rgba(255, 215, 0, 0.15); border-color: #ffd700; }
+        
+        .badge {
+            position: absolute; top: 12px; left: 12px;
+            background: #ff0055; color: #fff;
+            padding: 4px 10px; border-radius: 20px;
+            font-size: 12px; font-weight: bold; z-index: 2;
+        }
+
+        .img-box {
+            width: 100%; height: 280px;
+            background: #1e1e2d;
+            display: flex; justify-content: center; align-items: center;
+            overflow: hidden;
+        }
+        .img-box img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s; }
+        .card:hover .img-box img { transform: scale(1.08); }
+
+        .details { padding: 20px; text-align: center; }
+        .details h3 { font-size: 20px; color: #fff; margin-bottom: 6px; }
+        .details p { color: #aaa; font-size: 13px; margin-bottom: 12px; }
+
+        .price-box { margin: 15px 0; }
+        .old-price { text-decoration: line-through; color: #777; font-size: 14px; margin-right: 8px; }
+        .new-price { color: #ffd700; font-size: 22px; font-weight: bold; }
+
+        .btn-buy {
+            display: inline-block; width: 100%;
+            background: linear-gradient(45deg, #25d366, #128c7e);
+            color: #fff; text-decoration: none;
+            padding: 12px 0; border-radius: 8px;
+            font-weight: bold; font-size: 16px;
+            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
+            transition: 0.2s;
+        }
+        .btn-buy:active { transform: scale(0.98); }
+
+        /* Üstünlüklər Bölməsi */
+        .features {
+            display: flex; justify-content: space-around; flex-wrap: wrap;
+            margin-top: 40px; background: #111; padding: 20px; border-radius: 12px;
+        }
+        .feat-item { text-align: center; padding: 10px; }
+        .feat-item h4 { color: #ffd700; font-size: 16px; margin-bottom: 5px; }
+        .feat-item p { color: #888; font-size: 13px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>✨ GENEVA LÜKS SAAT KOLEKSİYASI ✨</h1>
+        <p>Klassik və Müasir Dizayn — Hər Üsluba Uyğun Qol Saatları</p>
+    </header>
+
+    <div class="container">
+        <div class="grid">
+            
+            <div class="card">
+                <div class="badge">ƏN ÇOX SATILAN</div>
+                <div class="img-box">
+                    <img src="1000279924.heic" alt="Gold Geneva Watch" onerror="this.src='https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=500'">
+                </div>
+                <div class="details">
+                    <h3>Geneva Royal Gold</h3>
+                    <p>Tam qızılı metallik kəmər, premium xronoqraf dizayn</p>
+                    <div class="price-box">
+                        <span class="old-price">45 AZN</span>
+                        <span class="new-price">29 AZN</span>
+                    </div>
+                    <a href="https://wa.me/9940552954962?text=Salam,%20Qızılı%20Geneva%20saatını%20sifariş%20etmək%20istəyirəm" class="btn-buy" target="_blank">📱 WhatsApp İlə Sifariş Et</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="badge">KOLLEKSİYA</div>
+                <div class="img-box">
+                    <img src="1000279918.heic" alt="Leather Geneva Watch" onerror="this.src='https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=500'">
+                </div>
+                <div class="details">
+                    <h3>Geneva Brown Leather</h3>
+                    <p>Qəhvəyi zamş/dəri kəmər, qara siferblat, gündəlik üslub</p>
+                    <div class="price-box">
+                        <span class="old-price">40 AZN</span>
+                        <span class="new-price">25 AZN</span>
+                    </div>
+                    <a href="https://wa.me/994500000000?text=Salam,%20Qəhvəyi%20Dəri%20Geneva%20saatını%20sifariş%20etmək%20istəyirəm" class="btn-buy" target="_blank">📱 WhatsApp İlə Sifariş Et</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="badge">MÜASİR</div>
+                <div class="img-box">
+                    <img src="1000279926.heic" alt="Black Metal Geneva Watch" onerror="this.src='https://images.unsplash.com/photo-1539185441755-769473a23570?w=500'">
+                </div>
+                <div class="details">
+                    <h3>Geneva Black Edition</h3>
+                    <p>Tam qara parıltılı dəmirlı kəmər, minimal qırmızı əqrəblər</p>
+                    <div class="price-box">
+                        <span class="old-price">45 AZN</span>
+                        <span class="new-price">27 AZN</span>
+                    </div>
+                    <a href="https://wa.me/994500000000?text=Salam,%20Qara%20Geneva%20saatını%20sifariş%20etmək%20istəyirəm" class="btn-buy" target="_blank">📱 WhatsApp İlə Sifariş Et</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="badge">YENİ</div>
+                <div class="img-box">
+                    <img src="1000279925.heic" alt="Gold Blue Geneva Watch" onerror="this.src='https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500'">
+                </div>
+                <div class="details">
+                    <h3>Geneva Ocean Gold</h3>
+                    <p>Qızılı korpus, dərin okean göyü siferblat</p>
+                    <div class="price-box">
+                        <span class="old-price">50 AZN</span>
+                        <span class="new-price">32 AZN</span>
+                    </div>
+                    <a href="https://wa.me/994500000000?text=Salam,%20Göy-Qızılı%20Geneva%20saatını%20sifariş%20etmək%20istəyirəm" class="btn-buy" target="_blank">📱 WhatsApp İlə Sifariş Et</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="features">
+            <div class="feat-item">
+                <h4>🚀 Sürətli Çatdırılma</h4>
+                <p>Bakı daxili 1 günə çatdırılma</p>
+            </div>
+            <div class="feat-item">
+                <h4>🎁 Hədiyyəlik Qutu</h4>
+                <p>Bütün saatlar hədiyyəlik paketdə</p>
+            </div>
+            <div class="feat-item">
+                <h4>💯 Keyfiyyət Zəmanəti</h4>
+                <p>Yoxlayıb, bəyənib ödəyirsiniz</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
